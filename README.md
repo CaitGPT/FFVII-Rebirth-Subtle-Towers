@@ -12,6 +12,9 @@ A player asked for this mod. We made it for them.
 Version 1.0.0, for game version 1.005. Tested on the Epic copy. The Steam copy's effect file is byte-identical, so the same
 files apply. No UE4SS needed.
 
+Download it from [Nexus Mods](https://www.nexusmods.com/finalfantasy7rebirth/mods/2589). [The video](https://www.youtube.com/watch?v=G3hlbA3zliw)
+shows it in game, then explains how it was built.
+
 ## Install
 
 Extract the zip into the game folder (the one that holds `End`), so the three files land in
