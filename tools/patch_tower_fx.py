@@ -11,13 +11,13 @@ Each change is found by its content, must match exactly once, and is checked aft
 The effect is a Niagara system with three emitters:
   Line_Main  ribbon renderer, BeamStart/BeamEnd: the tall beam
   Line005    sprite renderer (sprites along a line)
-  Point_VF   sprite renderer, fixed bounds of +-3 m: a small effect at the tower
+  Point_VF   sprite renderer, spawned from Line_Main's particles: the sparkles along the beam (seen in game,
+             turn 1: with only the first two off, a column of sparkles stayed where the beam was)
 and two system colours, System._Beam_Color_001 and _002, each sampled from a colour curve whose look-up table (RGBA
 samples) is stored in the system spawn script.
 
 Variants:
-  nobeam     Line_Main and Line005 draw nothing (their renderer reference is set to null); Point_VF is kept
-  nofx       all three emitters draw nothing
+  nobeam     all three emitters draw nothing (their renderer references are set to null): no beam, no sparkles
   faint      both beam colour tables scaled to 25 % (RGB; alpha kept)
 """
 import hashlib
@@ -36,8 +36,7 @@ RENDERERS = {"Line_Main": 8, "Line005": 17, "Point_VF": 18}
 BEAM_COLOUR_LUTS = [(72, 0.5, 2.0, 17.0), (164, 1.0, 1.0, 40.0)]
 
 VARIANTS = {
-    "nobeam": {"null_renderers": ["Line_Main", "Line005"], "colour_scale": None},
-    "nofx": {"null_renderers": ["Line_Main", "Line005", "Point_VF"], "colour_scale": None},
+    "nobeam": {"null_renderers": ["Line_Main", "Line005", "Point_VF"], "colour_scale": None},
     "faint": {"null_renderers": [], "colour_scale": 0.25},
 }
 

@@ -4,9 +4,9 @@ param(
     # Install/Uninstall: copy one variant into, or out of, the game's ~mods folder. Status: show what is installed.
     [ValidateSet('Build', 'Install', 'Uninstall', 'Status')]
     [string]$Mode = 'Build',
-    # nobeam: the beam and its line sprites draw nothing. nofx: the whole looping effect draws nothing.
+    # nobeam: the looping effect (beam, line sprites and sparkles) draws nothing.
     # faint: the beam colours at 25 %. control: the game's package unchanged, packed the same way (a packaging check).
-    [ValidateSet('nobeam', 'nofx', 'faint', 'control')]
+    [ValidateSet('nobeam', 'faint', 'control')]
     [string]$Variant = 'nobeam',
     # Machine paths, JSON (default tools\build-config.local.json; see build-config.example.json).
     [string]$ConfigPath = $null
@@ -30,7 +30,7 @@ if (Test-Path -LiteralPath $ConfigPath) {
 }
 if (-not $Config.GameRoot) { throw "Set GameRoot in $ConfigPath (see build-config.example.json)." }
 
-$AllVariants = 'nobeam', 'nofx', 'faint', 'control'
+$AllVariants = 'nobeam', 'faint', 'control'
 function Get-PackageName([string]$Name) { 'SubtleTowers_' + (Get-Culture).TextInfo.ToTitleCase($Name) + '_P' }
 $PackageName = Get-PackageName $Variant
 $AssetPath = 'End\Content\Effect\Resident\Particle\Common\FX_R_Common_Tower_Loop_01.uasset'

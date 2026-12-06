@@ -3,7 +3,7 @@
 A FINAL FANTASY VII REBIRTH mod that removes or tones down the tall green beams above the remnawave towers, keeping
 the towers, their activation and their map icons as they are.
 
-Status: research and first in-game test. Not released.
+Status: first in-game test done (Epic 1.005). Not released.
 
 ## How it works
 
@@ -13,8 +13,7 @@ container. No game files are stored in this repository: the build reads them fro
 
 | Variant | What changes |
 | --- | --- |
-| `nobeam` | The beam ribbon and its line sprites draw nothing |
-| `nofx` | Nothing of the looping effect is drawn |
+| `nobeam` | Nothing of the looping effect is drawn: no beam and no sparkles. The towers' own green lights stay |
 | `faint` | The beam's two colours are scaled to 25 % |
 
 Build: copy `tools/build-config.example.json` to `tools/build-config.local.json`, set the paths, then
