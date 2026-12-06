@@ -26,6 +26,7 @@ import sys
 
 KNOWN_VANILLA = {
     # Epic 1.005 (1.005_2026_0528_2133), pakchunk3-WindowsNoEditor, chunk 0cc47bbdf3cd3b0800000002
+    # Steam 1.005: the same package, byte for byte (checked 2026-12-06).
     "a8a87d65db751efb0f77b74a465153c962ba8a7ac96c0e5b2332e26c35656f64": "epic-1.005",
 }
 
