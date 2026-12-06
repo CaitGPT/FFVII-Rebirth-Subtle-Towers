@@ -23,8 +23,8 @@ It replaces one effect file, so it works alongside other mods unless they change
 ## How it works
 
 The beam is one Niagara effect, `FX_R_Common_Tower_Loop_01`. The mod is the game's own copy of it with the renderer
-references of its three emitters set to null, so they draw nothing. The details, our test results and the dead ends are in
-[docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
+references of its three emitters set to null, so they draw nothing. The details and our test results are in [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md), and the story of the build,
+dead ends included, in [docs/HOW-WE-BUILT-IT.md](docs/HOW-WE-BUILT-IT.md).
 
 ## Build
 

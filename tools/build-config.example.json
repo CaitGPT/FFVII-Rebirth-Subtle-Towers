@@ -1,7 +1,7 @@
 {
-  "GameRoot": "D:\\Epic Games\\FinalFantasyVIIRebirth",
-  "UnrealReZen": "D:\\FF7RebirthModding\\Tools\\UnrealReZen\\UnrealReZen.exe",
-  "Retoc": "D:\\FF7RebirthModding\\Tools\\retoc-ff7r-src\\target\\release\\retoc.exe",
+  "GameRoot": "C:\Games\FinalFantasyVIIRebirth",
+  "UnrealReZen": "C:\Tools\UnrealReZen\UnrealReZen.exe",
+  "Retoc": "C:\Tools\retoc\retoc.exe",
   "Python": "python",
-  "BuildRoot": "D:\\FF7RebirthModding\\Mods\\SubtleTowers\\Build"
+  "BuildRoot": "C:\Modding\SubtleTowers\Build"
 }
